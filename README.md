@@ -2,7 +2,7 @@
 
 Independent **zero-dependency** TypeScript SDK, crash-safe African-fiat CSV payroll CLI (`paycrest-payroll`), webhook devkit, and AI framework adapters built cleanly against [Paycrest's public v2 API](https://docs.paycrest.io/implementation-guides/sender-api-integration) (`https://api.paycrest.io/v2`).
 
-> **Community tool notice:** Built and maintained independently by [Olu (`Olalolo22`)](https://github.com/Olalolo22), not affiliated with or endorsed by Paycrest. Written clean-room from scratch under MIT with zero runtime dependencies. Paycrest runs on mainnet only — always test with small amounts first.
+> **Community tool notice:** Built and maintained independently by [Olu (`Olalolo22`)](https://github.com/Olalolo22), not affiliated with or endorsed by Paycrest. Written independently under MIT against Paycrest's public v2 API docs, with zero runtime dependencies. Paycrest runs on mainnet only — always test with small amounts first.
 
 ---
 
