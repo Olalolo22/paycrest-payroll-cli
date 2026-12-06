@@ -1,0 +1,5 @@
+name,fiat,institution,account_identifier,amount,amount_in,memo,channel,business_number
+Ada Obi,NGN,GTBINGLA,0123456789,250,crypto,December engineering salary,,
+Kwame Mensah,GHS,GHCBGHAC,1029384756,150,crypto,December design retainer,,
+Wanjiku Kamau,KES,SAFAKEPC,254712345678,100,crypto,December ops stipend,Mobile,
+Nairobi Office Rent,KES,SAFAKEPC,INV-2026-12,50,crypto,Office internet,Paybill,400200

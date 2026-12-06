@@ -1,0 +1,63 @@
+{
+  "name": "paycrest-payroll-cli",
+  "version": "0.1.0",
+  "description": "Independent zero-dependency TypeScript SDK, crash-safe African-fiat CSV payroll CLI, webhook devkit, and AI framework adapters for Paycrest's public v2 API.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Olu <https://github.com/Olalolo22>",
+  "homepage": "https://github.com/Olalolo22/paycrest-payroll-cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Olalolo22/paycrest-payroll-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Olalolo22/paycrest-payroll-cli/issues"
+  },
+  "keywords": [
+    "paycrest",
+    "payroll",
+    "stablecoin",
+    "offramp",
+    "onramp",
+    "ngn",
+    "kes",
+    "mpesa",
+    "ghs",
+    "webhooks",
+    "ai-agents",
+    "sdk",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "paycrest-payroll": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./adapters": {
+      "types": "./dist/adapters/index.d.ts",
+      "default": "./dist/adapters/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.ts",
+    "cli": "node dist/cli.js",
+    "prepublishOnly": "npm run typecheck && npm run test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
